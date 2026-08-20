@@ -1,4 +1,4 @@
-MYSQL_HOST: mysql.devaws84s.online
+MYSQL_HOST: mysql-{{ env }}.devaws84s.online
 MYSQL_ROOT_USER: root
 MYSQL_ROOT_PASSWORD: RoboShop@1
-CART_HOST: cart.devaws84s.online
+CART_HOST: cart.backend-{{ env }}.devaws84s.online

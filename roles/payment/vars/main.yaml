@@ -1,5 +1,5 @@
-CART_HOST: cart.devaws84s.online
-USER_HOST: user.devaws84s.online
-RABBITMQ_HOST: rabbitmq.devaws84s.online
+CART_HOST: cart.backend-{{ env }}.devaws84s.online
+USER_HOST: user.backend-{{ env }}.devaws84s.online
+RABBITMQ_HOST: rabbitmq-{{ env }}.devaws84s.online
 RABBITMQ_USER: roboshop
 RABBITMQ_PASSWORD: roboshop123
